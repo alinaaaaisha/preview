@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3M Bangi Seksyen 7 | Coating, Tinted & PPF</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-sans antialiased">
+  <!-- Navbar -->
+  <header class="bg-neutral-900/95 backdrop-blur border-b border-neutral-800 sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 py-3.5 flex justify-between items-center">
+      <div class="flex items-center gap-2.5">
+        <span class="bg-red-600 text-white font-black text-sm px-2 py-0.5 rounded">3M</span>
+        <div>
+          <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-white">BANGI SEKSYEN 7</h1>
+          <p class="text-[11px] text-neutral-400">Coating • Security Tint • PPF</p>
+        </div>
+      </div>
+      <a href="#quote" class="bg-red-600 hover:bg-red-500 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-lg transition">
+        Semak Harga Kereta
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero + Interactive Quote Selector -->
+  <section class="py-14 px-4 bg-gradient-to-b from-neutral-900 to-neutral-950 border-b border-neutral-800">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <span class="inline-block bg-red-600/15 border border-red-500/30 text-red-400 text-xs font-bold px-3 py-1 rounded-full mb-4">
+          Seksyen 7 Bandar Baru Bangi • Isnin–Ahad
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight mb-4 leading-tight">
+          Perlindungan Cat & Tinted Premium Spec JPJ Untuk Kereta Anda.
+        </h2>
+        <p class="text-neutral-400 text-sm sm:text-base mb-6">
+          Elakkan haba panas terik Malaysia dan batu jalan merosakkan cat kereta baru anda. Pilih saiz kereta dan pakej di sebelah untuk dapatkan sebut harga pantas.
+        </p>
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div class="bg-neutral-900 border border-neutral-800 p-3 rounded-xl">
+            <p class="text-red-500 font-black text-lg">99%</p>
+            <p class="text-[11px] text-neutral-400">UV Rejection</p>
+          </div>
+          <div class="bg-neutral-900 border border-neutral-800 p-3 rounded-xl">
+            <p class="text-red-500 font-black text-lg">JPJ</p>
+            <p class="text-[11px] text-neutral-400">Spec Compliant</p>
+          </div>
+          <div class="bg-neutral-900 border border-neutral-800 p-3 rounded-xl">
+            <p class="text-red-500 font-black text-lg">PPF</p>
+            <p class="text-[11px] text-neutral-400">Self-Healing</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Package Builder -->
+      <div id="quote" class="bg-neutral-900 border border-neutral-800 p-6 rounded-2xl shadow-2xl">
+        <h3 class="text-lg font-extrabold text-white mb-1">Dapatkan Sebut Harga Pantas</h3>
+        <p class="text-xs text-neutral-400 mb-4">Pilih kategori kereta & servis untuk terus WhatsApp pakar kami:</p>
+        <div class="space-y-3">
+          <div>
+            <label class="block text-xs font-bold text-neutral-300 mb-1">Saiz / Jenis Kereta</label>
+            <select id="carSize" class="w-full bg-neutral-950 border border-neutral-700 rounded-xl px-3 py-2.5 text-sm text-white">
+              <option value="Compact / Hatchback (Myvi, Yaris, Swift)">Compact / Hatchback (Myvi, Yaris, dll)</option>
+              <option value="Sedan (Civic, City, Vios, Camry)">Sedan (Civic, City, Vios, dll)</option>
+              <option value="SUV / Crossover (X50, X70, CR-V, HRV)">SUV / Crossover (X50, X70, CR-V, dll)</option>
+              <option value="MPV / 4x4 (Alphard, Vellfire, Hilux)">MPV / 4x4 (Alphard, Vellfire, Hilux)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-neutral-300 mb-1">Servis Diperlukan</label>
+            <select id="carService" class="w-full bg-neutral-950 border border-neutral-700 rounded-xl px-3 py-2.5 text-sm text-white">
+              <option value="3M Window Tinted (Full Car)">3M Window Tinted (Full Car)</option>
+              <option value="Ceramic / Graphene Coating">Ceramic / Graphene Coating</option>
+              <option value="Paint Protection Film (PPF)">Paint Protection Film (PPF)</option>
+              <option value="Combo Tinted + Coating">Pakej Combo (Tinted + Coating)</option>
+            </select>
+          </div>
+          <button onclick="sendCarQuote()" class="w-full bg-red-600 hover:bg-red-500 text-white font-extrabold py-3 rounded-xl text-sm transition">
+            Minta Harga Pakej di WhatsApp →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section class="max-w-5xl mx-auto px-4 py-12">
+    <h3 class="text-xl sm:text-2xl font-extrabold mb-6">Servis Utama Kami</h3>
+    <div class="grid sm:grid-cols-3 gap-4">
+      <div class="bg-neutral-900 p-5 rounded-2xl border border-neutral-800">
+        <h4 class="font-bold text-lg text-white mb-2">3M Security & Solar Tint</h4>
+        <p class="text-sm text-neutral-400">Tolak bahang matahari secara maksimum dengan kejelasan pandangan malam yang tajam.</p>
+      </div>
+      <div class="bg-neutral-900 p-5 rounded-2xl border border-red-600/60">
+        <h4 class="font-bold text-lg text-white mb-2">Nano Ceramic Coating</h4>
+        <p class="text-sm text-neutral-400">Kilauan mendalam macam cermin, kalis air hujan berasid, dan mudah dicuci.</p>
+      </div>
+      <div class="bg-neutral-900 p-5 rounded-2xl border border-neutral-800">
+        <h4 class="font-bold text-lg text-white mb-2">TPU Paint Protection Film</h4>
+        <p class="text-sm text-neutral-400">Lapisan filem lutsinar tahan lasak lindungi bumper & bonet daripada kesan batu kecil.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-neutral-900 border-t border-neutral-800 py-8 px-4 text-sm text-neutral-400">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between gap-4">
+      <div>
+        <p class="text-white font-bold">3M Bangi Seksyen 7 (Coating, Tinted, PPF)</p>
+        <p>57, Jalan 7/7a, Seksyen 7, 43650 Bandar Baru Bangi, Selangor</p>
+      </div>
+      <p class="text-red-400 font-bold">WhatsApp: 016-959 5458</p>
+    </div>
+  </footer>
+
+  <script>
+    function sendCarQuote() {
+      const size = document.getElementById('carSize').value;
+      const srv = document.getElementById('carService').value;
+      const msg = `Salam 3M Bangi Sek 7! Saya nak tanya sebut harga pakej:%0A• Jenis Kereta: ${encodeURIComponent(size)}%0A• Servis: ${encodeURIComponent(srv)}`;
+      window.open(`https://wa.me/60169595458?text=${msg}`, '_blank');
+    }
+  </script>
+</body>
+</html>

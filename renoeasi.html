@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RenoEasi (M) Sdn Bhd | Renovation & Interior Design Kajang</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+  <!-- Header -->
+  <header class="bg-white border-b border-stone-200 sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 py-3.5 flex justify-between items-center">
+      <div>
+        <span class="text-[11px] font-bold uppercase tracking-widest text-amber-700">Taman Rakan • Kajang & Lembah Klang</span>
+        <h1 class="text-lg font-extrabold text-stone-900">RenoEasi (M) Sdn Bhd</h1>
+      </div>
+      <a href="#sitevisit" class="bg-stone-900 hover:bg-stone-800 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-lg transition">
+        Tempah Site Visit
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero + Interactive Renovation Estimator -->
+  <section class="bg-stone-900 text-white py-14 px-4">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <span class="inline-block bg-amber-500/20 border border-amber-400/30 text-amber-300 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+          Kontraktor Ubah Suai & Pereka Dalaman Berdaftar
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight mb-4">
+          Ubah Suai Rumah Impian Anda Dengan Rekaan Kemas & Bajet Terkawal.
+        </h2>
+        <p class="text-stone-300 text-sm sm:text-base mb-6 leading-relaxed">
+          Dari kabinet dapur moden, plaster siling, hingga ubah suai penuh rumah teres & kondominium di sekitar Kajang, Bangi, dan Lembah Klang.
+        </p>
+        <div class="flex flex-wrap gap-3 text-xs text-stone-300">
+          <span class="bg-stone-800 px-3 py-1.5 rounded-lg">✓ Sebut Harga Terperinci</span>
+          <span class="bg-stone-800 px-3 py-1.5 rounded-lg">✓ Kualiti Kerja Terjamin</span>
+          <span class="bg-stone-800 px-3 py-1.5 rounded-lg">✓ Siap Ikut Jadual</span>
+        </div>
+      </div>
+
+      <!-- Interactive Lead Capture Card -->
+      <div id="sitevisit" class="bg-white text-stone-800 p-6 rounded-2xl shadow-xl">
+        <h3 class="text-lg font-extrabold text-stone-900 mb-1">Semak Anggaran & Site Visit</h3>
+        <p class="text-xs text-stone-500 mb-4">Isi pilihan ringkas di bawah untuk terus berbincang dengan team kami:</p>
+        <div class="space-y-3">
+          <div>
+            <label class="block text-xs font-bold text-stone-700 mb-1">Jenis Kediaman</label>
+            <select id="renoType" class="w-full border border-stone-300 rounded-xl px-3 py-2.5 text-sm">
+              <option value="Rumah Teres (1 / 2 Tingkat)">Rumah Teres (1 / 2 Tingkat)</option>
+              <option value="Kondominium / Apartment">Kondominium / Apartment</option>
+              <option value="Semi-D / Banglo">Semi-D / Banglo</option>
+              <option value="Pejabat / Kedai Komersial">Pejabat / Kedai Komersial</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-stone-700 mb-1">Skop Kerja Utama</label>
+            <select id="renoScope" class="w-full border border-stone-300 rounded-xl px-3 py-2.5 text-sm">
+              <option value="Kabinet Dapur & Wardrobe Custom">Kabinet Dapur & Wardrobe Custom</option>
+              <option value="Plaster Siling, Wiring & Lantai">Plaster Siling, Wiring & Lantai</option>
+              <option value="Extend Dapur / Ruang Tamu">Extend Dapur / Ruang Tamu</option>
+              <option value="Full House Renovation & ID">Full House Renovation & Interior Design</option>
+            </select>
+          </div>
+          <button onclick="sendRenoQuote()" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-xl text-sm shadow transition">
+            Hantar Pertanyaan ke WhatsApp →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="max-w-5xl mx-auto px-4 py-12">
+    <h3 class="text-xl sm:text-2xl font-extrabold text-stone-900 mb-6">Kepakaran Kami</h3>
+    <div class="grid sm:grid-cols-3 gap-4">
+      <div class="bg-white p-5 rounded-2xl border border-stone-200">
+        <h4 class="font-bold text-lg text-stone-900 mb-2">Custom Carpentry & Kitchen</h4>
+        <p class="text-sm text-stone-600">Rekaan kabinet dapur, TV console, dan almari pakaian custom mengikut ukuran ruang.</p>
+      </div>
+      <div class="bg-white p-5 rounded-2xl border border-stone-200">
+        <h4 class="font-bold text-lg text-stone-900 mb-2">Interior Design & 3D</h4>
+        <p class="text-sm text-stone-600">Visualisasi susun atur moden supaya anda nampak hasil akhir sebelum kerja bermula.</p>
+      </div>
+      <div class="bg-white p-5 rounded-2xl border border-stone-200">
+        <h4 class="font-bold text-lg text-stone-900 mb-2">Full Renovation & Extension</h4>
+        <p class="text-sm text-stone-600">Kerja struktur, pemasangan jubin, plaster siling, pendawaian elektrik, dan mengecat.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-stone-900 text-stone-400 py-8 px-4 text-sm">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between gap-4">
+      <div>
+        <p class="text-white font-bold">RenoEasi (M) Sdn Bhd</p>
+        <p>33, Jalan Rakan 13, Taman Rakan, 43200 Kajang, Selangor</p>
+      </div>
+      <p class="text-amber-400 font-semibold">WhatsApp: 010-666 4075</p>
+    </div>
+  </footer>
+
+  <script>
+    function sendRenoQuote() {
+      const type = document.getElementById('renoType').value;
+      const scope = document.getElementById('renoScope').value;
+      const msg = `Salam RenoEasi! Saya berminat nak tanya anggaran ubah suai:%0A• Jenis Rumah: ${encodeURIComponent(type)}%0A• Skop Kerja: ${encodeURIComponent(scope)}`;
+      window.open(`https://wa.me/60106664075?text=${msg}`, '_blank');
+    }
+  </script>
+</body>
+</html>
