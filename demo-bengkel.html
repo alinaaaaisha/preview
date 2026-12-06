@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Auto Garage & Detailing | Demo Website by YazTech</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans antialiased">
+  <!-- Demo Banner -->
+  <div class="bg-amber-400 text-zinc-950 text-xs font-semibold text-center py-2 px-4">
+    Paparan Demo oleh <span class="font-black">YazTech</span> • Sesuai untuk Bengkel Kereta, Auto Spa, Tinted & Detailing
+  </div>
+
+  <!-- Navbar -->
+  <header class="bg-zinc-900/95 backdrop-blur border-b border-zinc-800 sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 py-3.5 flex justify-between items-center">
+      <div>
+        <span class="text-[11px] font-bold uppercase tracking-widest text-amber-400">Kajang & Bangi</span>
+        <h1 class="text-lg font-extrabold text-white">APEX AUTO GARAGE</h1>
+      </div>
+      <a href="#quote" class="bg-amber-400 hover:bg-amber-300 text-zinc-950 text-xs sm:text-sm font-bold px-4 py-2 rounded-lg transition">
+        Semak Harga Servis
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section with Image -->
+  <section class="py-12 px-4 bg-gradient-to-b from-zinc-900 to-zinc-950 border-b border-zinc-800">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <span class="inline-block bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+          Isnin – Sabtu • 9:00 AM – 6:30 PM
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight mb-4 leading-tight">
+          Servis Berkala, Diagnostik & Penjagaan Kereta Telus Tanpa Caj Tersembunyi.
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base mb-6 leading-relaxed">
+          Pilih jenis kenderaan dan servis di bawah untuk dapatkan anggaran kos terus di WhatsApp sebelum hantar kereta ke bengkel kami.
+        </p>
+        <a href="#quote" class="inline-block bg-amber-400 text-zinc-950 font-extrabold px-6 py-3 rounded-xl text-sm shadow-lg hover:bg-amber-300 transition">
+          Dapatkan Sebut Harga WhatsApp →
+        </a>
+      </div>
+
+      <!-- Workshop / Car Image -->
+      <div class="rounded-2xl overflow-hidden shadow-2xl border border-zinc-800">
+        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80"
+             alt="Servis dan Penjagaan Kereta"
+             class="w-full h-64 sm:h-80 object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid with Photos -->
+  <section class="max-w-5xl mx-auto px-4 py-12">
+    <h3 class="text-2xl font-extrabold mb-6">Servis & Kepakaran Kami</h3>
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="bg-zinc-900 rounded-2xl border border-zinc-800 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=600&q=80"
+             alt="Major dan Minor Service" class="w-full h-44 object-cover" />
+        <div class="p-5">
+          <span class="text-xs font-bold text-amber-400 uppercase">Penyelenggaraan</span>
+          <h4 class="font-bold text-lg text-white mt-1 mb-2">Major & Minor Service</h4>
+          <p class="text-sm text-zinc-400">Tukar minyak enjin, oil filter, minyak gearbox & pemeriksaan 20-point keselamatan.</p>
+        </div>
+      </div>
+
+      <div class="bg-zinc-900 rounded-2xl border border-zinc-800 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=600&q=80"
+             alt="Auto Detailing dan Coating" class="w-full h-44 object-cover" />
+        <div class="p-5">
+          <span class="text-xs font-bold text-amber-400 uppercase">Penampilan</span>
+          <h4 class="font-bold text-lg text-white mt-1 mb-2">Polish & Ceramic Coating</h4>
+          <p class="text-sm text-zinc-400">Kembalikan kilauan cat kereta seperti baru serta perlindungan kalis air & UV.</p>
+        </div>
+      </div>
+
+      <div class="bg-zinc-900 rounded-2xl border border-zinc-800 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=600&q=80"
+             alt="Brek dan Aircond" class="w-full h-44 object-cover" />
+        <div class="p-5">
+          <span class="text-xs font-bold text-amber-400 uppercase">Baik Pulih</span>
+          <h4 class="font-bold text-lg text-white mt-1 mb-2">Aircond, Brek & Enjin</h4>
+          <p class="text-sm text-zinc-400">Diagnostik komputer tepat untuk masalah enjin, sistem brek, dan aircond kurang sejuk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Quote Box -->
+  <section id="quote" class="max-w-3xl mx-auto px-4 pb-14">
+    <div class="bg-zinc-900 border border-zinc-800 p-6 sm:p-8 rounded-2xl shadow-xl">
+      <h3 class="text-xl font-extrabold text-white mb-1">Semak Anggaran Harga Servis</h3>
+      <p class="text-xs text-zinc-400 mb-5">Pilih kategori kereta dan jenis servis untuk terus hantar ke WhatsApp bengkel:</p>
+      <div class="grid sm:grid-cols-2 gap-3 mb-4">
+        <div>
+          <label class="block text-xs font-bold text-zinc-300 mb-1">Kategori Kereta</label>
+          <select id="garageCar" class="w-full bg-zinc-950 border border-zinc-700 rounded-xl px-3 py-2.5 text-sm text-white">
+            <option value="Compact / Hatchback (Myvi, Axia, Jazz)">Compact / Hatchback (Myvi, Axia, dll)</option>
+            <option value="Sedan (City, Vios, Civic, Camry)">Sedan (City, Vios, Civic, dll)</option>
+            <option value="SUV / MPV (X50, X70, Alza, Vellfire)">SUV / MPV (X50, X70, Alza, dll)</option>
+            <option value="4x4 / Continental">4x4 / Continental</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-zinc-300 mb-1">Jenis Servis</label>
+          <select id="garageService" class="w-full bg-zinc-950 border border-zinc-700 rounded-xl px-3 py-2.5 text-sm text-white">
+            <option value="Minor / Major Service">Minor / Major Service</option>
+            <option value="Polish & Ceramic Coating">Polish & Ceramic Coating</option>
+            <option value="Servis Aircond / Brek">Servis Aircond / Brek</option>
+            <option value="Check Engine / Masalah Lain">Check Engine / Masalah Lain</option>
+          </select>
+        </div>
+      </div>
+      <button onclick="sendGarageDemo()" class="w-full bg-amber-400 hover:bg-amber-300 text-zinc-950 font-extrabold py-3.5 rounded-xl text-sm transition">
+        Minta Quotation di WhatsApp →
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-zinc-900 border-t border-zinc-800 py-8 px-4 text-sm text-zinc-400">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between gap-4">
+      <div>
+        <p class="text-white font-bold">Apex Auto Garage & Detailing (Contoh Paparan)</p>
+        <p>Lot 88, Jalan Kajang Utama, 43000 Kajang, Selangor</p>
+      </div>
+      <p class="text-amber-400 font-semibold">Dibina oleh YazTech</p>
+    </div>
+  </footer>
+
+  <script>
+    function sendGarageDemo() {
+      const car = document.getElementById('garageCar').value;
+      const srv = document.getElementById('garageService').value;
+      alert(`Simulasi Butang WhatsApp Berjaya!\n\nMesej yang akan dihantar ke WhatsApp bengkel:\n"Salam Apex Auto! Saya nak tanya harga ${srv} untuk kereta ${car}."`);
+    }
+  </script>
+</body>
+</html>
