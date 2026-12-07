@@ -266,13 +266,17 @@
       document.getElementById('monthlyResult').innerText = `RM ${monthly.toLocaleString()} / month`;
     }
 
+    const whatsappNumber = '60126886777'; // Tukar kepada '60102220232' jika nak guna nombor Nadzreen
+
     function inquireCar(model) {
-      alert(`Demo Action:\nThis button will open LUXE Vehicles' WhatsApp directly with pre-filled text:\n\n"Hi LUXE Vehicles! I'm interested in the ${model}. Is it still available for viewing?"`);
+      const msg = `Hi LUXE Vehicles! I'm interested in the ${encodeURIComponent(model)} from your website. Is it still available for viewing?`;
+      window.open(`https://wa.me/${whatsappNumber}?text=${msg}`, '_blank');
     }
 
     function inquireLoan() {
       const monthly = document.getElementById('monthlyResult').innerText;
-      alert(`Demo Action:\nOpens WhatsApp directly with:\n\n"Hi LUXE Vehicles! I calculated an estimated ${monthly} on your website and would like to check loan eligibility."`);
+      const msg = `Hi LUXE Vehicles! I calculated an estimated ${encodeURIComponent(monthly)} on your website and would like to check my loan eligibility.`;
+      window.open(`https://wa.me/${whatsappNumber}?text=${msg}`, '_blank');
     }
   </script>
 </body>
