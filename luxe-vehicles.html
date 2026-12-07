@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXE Vehicles Malaysia | Your Dream Car Journey Starts Here</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans antialiased">
+  <!-- Top Bar -->
+  <header class="bg-zinc-900/95 backdrop-blur border-b border-zinc-800 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex justify-between items-center">
+      <div>
+        <h1 class="text-lg sm:text-xl font-black tracking-widest text-white">LUXE VEHICLES</h1>
+        <p class="text-[10px] uppercase tracking-widest text-amber-400">Malaysia • Premium & Recond Selection</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="#calculator" class="hidden sm:inline-block text-xs font-semibold text-zinc-300 hover:text-white">Loan Calculator</a>
+        <a href="#inventory" class="bg-amber-400 hover:bg-amber-300 text-zinc-950 text-xs sm:text-sm font-extrabold px-4 py-2 rounded-lg transition">
+          Browse Stock
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero + Search Bar (Carro/Carsome Style) -->
+  <section class="bg-gradient-to-b from-zinc-900 to-zinc-950 py-12 px-4 border-b border-zinc-800">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl">
+        <span class="inline-block bg-amber-400/10 border border-amber-400/30 text-amber-300 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+          Verified Quality • Ready Stock
+        </span>
+        <h2 class="text-3xl sm:text-5xl font-black tracking-tight text-white mb-3 leading-tight">
+          Your Dream Car Journey Starts Here.
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base mb-6">
+          Explore curated luxury, sports, and executive vehicles. Filter by model, calculate monthly installments, and book a private viewing instantly.
+        </p>
+      </div>
+
+      <!-- Search & Filter Box -->
+      <div class="bg-zinc-900 border border-zinc-800 p-4 rounded-2xl shadow-2xl space-y-3">
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input type="text" id="searchInput" onkeyup="filterCars()"
+                 placeholder="Search model (e.g. Porsche Taycan, GR86, Alphard, BMW X5)..."
+                 class="flex-1 bg-zinc-950 border border-zinc-700 rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-400" />
+          <div class="flex gap-2 overflow-x-auto pb-1 sm:pb-0">
+            <button onclick="setCategory('ALL')" class="cat-btn bg-amber-400 text-zinc-950 font-bold text-xs px-4 py-2.5 rounded-xl whitespace-nowrap">All Units</button>
+            <button onclick="setCategory('SPORTS')" class="cat-btn bg-zinc-800 text-zinc-300 font-semibold text-xs px-4 py-2.5 rounded-xl whitespace-nowrap">Sports</button>
+            <button onclick="setCategory('SUV')" class="cat-btn bg-zinc-800 text-zinc-300 font-semibold text-xs px-4 py-2.5 rounded-xl whitespace-nowrap">SUV</button>
+            <button onclick="setCategory('MPV')" class="cat-btn bg-zinc-800 text-zinc-300 font-semibold text-xs px-4 py-2.5 rounded-xl whitespace-nowrap">Luxury MPV</button>
+            <button onclick="setCategory('EV')" class="cat-btn bg-zinc-800 text-zinc-300 font-semibold text-xs px-4 py-2.5 rounded-xl whitespace-nowrap">EV / Performance</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inventory Grid -->
+  <section id="inventory" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="flex justify-between items-end mb-6">
+      <div>
+        <h3 class="text-2xl font-extrabold text-white">Featured Inventory</h3>
+        <p class="text-xs text-zinc-400 mt-1">Click any unit to request full spec sheet, auction report & viewing appointment.</p>
+      </div>
+      <span id="unitCount" class="text-xs font-bold text-amber-400">Showing 4 Units</span>
+    </div>
+
+    <div id="carGrid" class="grid sm:grid-cols-2 lg:grid-cols-2 gap-6">
+      <!-- Car 1: Porsche Taycan -->
+      <div class="car-card bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden flex flex-col justify-between" data-category="EV" data-name="porsche taycan pre-facelift facelift">
+        <div>
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=900&q=80" alt="Porsche Taycan" class="w-full h-56 object-cover" />
+            <span class="absolute top-3 left-3 bg-amber-400 text-zinc-950 text-[11px] font-black px-2.5 py-1 rounded-md uppercase">2 Units Available</span>
+            <span class="absolute top-3 right-3 bg-zinc-950/80 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md">Pre-Facelift & Facelift</span>
+          </div>
+          <div class="p-5">
+            <div class="flex justify-between items-start gap-2">
+              <h4 class="text-lg font-extrabold text-white">Porsche Taycan (2 Units Selection)</h4>
+              <span class="text-amber-400 font-extrabold text-sm whitespace-nowrap">RM 3xx,xxx</span>
+            </div>
+            <p class="text-xs text-zinc-400 mt-1">Full Electric Performance • Unregistered / Recond • Ready Stock</p>
+            <div class="flex flex-wrap gap-2 mt-3 text-[11px] text-zinc-300">
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Auto</span>
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Low Mileage</span>
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Full Spec</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button onclick="inquireCar('Porsche Taycan (Pre-Facelift / Facelift)')" class="w-full bg-amber-400 hover:bg-amber-300 text-zinc-950 font-extrabold py-3 rounded-xl text-xs sm:text-sm transition">
+            Enquire Unit & Book Viewing →
+          </button>
+        </div>
+      </div>
+
+      <!-- Car 2: Toyota GR86 -->
+      <div class="car-card bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden flex flex-col justify-between" data-category="SPORTS" data-name="toyota gr86 automatic sports">
+        <div>
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1626668893632-6f3a4466d22f?auto=format&fit=crop&w=900&q=80" alt="Toyota GR86" class="w-full h-56 object-cover" />
+            <span class="absolute top-3 left-3 bg-red-600 text-white text-[11px] font-black px-2.5 py-1 rounded-md uppercase">3 Units Ready</span>
+            <span class="absolute top-3 right-3 bg-zinc-950/80 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md">Automatic</span>
+          </div>
+          <div class="p-5">
+            <div class="flex justify-between items-start gap-2">
+              <h4 class="text-lg font-extrabold text-white">Toyota GR86 (3 Units Automatic)</h4>
+              <span class="text-amber-400 font-extrabold text-sm whitespace-nowrap">RM 2xx,xxx</span>
+            </div>
+            <p class="text-xs text-zinc-400 mt-1">2.4L Boxer Engine • Rear-Wheel Drive • Multiple Colours</p>
+            <div class="flex flex-wrap gap-2 mt-3 text-[11px] text-zinc-300">
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Automatic</span>
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Grade 4.5 / 5</span>
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Year End Deal</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button onclick="inquireCar('Toyota GR86 (Automatic)')" class="w-full bg-amber-400 hover:bg-amber-300 text-zinc-950 font-extrabold py-3 rounded-xl text-xs sm:text-sm transition">
+            Enquire Unit & Book Viewing →
+          </button>
+        </div>
+      </div>
+
+      <!-- Car 3: 2017 BMW X5 xDrive40e -->
+      <div class="car-card bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden flex flex-col justify-between" data-category="SUV" data-name="2017 bmw x5 xdrive 40e suv">
+        <div>
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=900&q=80" alt="BMW X5" class="w-full h-56 object-cover" />
+            <span class="absolute top-3 left-3 bg-zinc-950/85 text-amber-400 border border-amber-400/40 text-[11px] font-bold px-2.5 py-1 rounded-md uppercase">LUXE Selection</span>
+          </div>
+          <div class="p-5">
+            <div class="flex justify-between items-start gap-2">
+              <h4 class="text-lg font-extrabold text-white">2017 BMW X5 xDrive40e</h4>
+              <span class="text-amber-400 font-extrabold text-sm whitespace-nowrap">RM 1xx,xxx</span>
+            </div>
+            <p class="text-xs text-zinc-400 mt-1">Plug-in Hybrid Luxury SUV • M-Sport Package • Tip-Top Condition</p>
+            <div class="flex flex-wrap gap-2 mt-3 text-[11px] text-zinc-300">
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">xDrive AWD</span>
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Panoramic Roof</span>
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Verified History</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button onclick="inquireCar('2017 BMW X5 xDrive40e')" class="w-full bg-amber-400 hover:bg-amber-300 text-zinc-950 font-extrabold py-3 rounded-xl text-xs sm:text-sm transition">
+            Enquire Unit & Book Viewing →
+          </button>
+        </div>
+      </div>
+
+      <!-- Car 4: Toyota Alphard Z AGH40 -->
+      <div class="car-card bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden flex flex-col justify-between" data-category="MPV" data-name="toyota alphard z agh40 mpv">
+        <div>
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80" alt="Luxury MPV" class="w-full h-56 object-cover" />
+            <span class="absolute top-3 left-3 bg-emerald-500 text-zinc-950 text-[11px] font-black px-2.5 py-1 rounded-md uppercase">Hot Model</span>
+          </div>
+          <div class="p-5">
+            <div class="flex justify-between items-start gap-2">
+              <h4 class="text-lg font-extrabold text-white">Toyota Alphard Z (AGH40)</h4>
+              <span class="text-amber-400 font-extrabold text-sm whitespace-nowrap">RM 3xx,xxx</span>
+            </div>
+            <p class="text-xs text-zinc-400 mt-1">Latest Generation Executive MPV • Pilot Seats • Full Modellista Option</p>
+            <div class="flex flex-wrap gap-2 mt-3 text-[11px] text-zinc-300">
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">AGH40</span>
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Executive Lounge</span>
+              <span class="bg-zinc-800 px-2.5 py-1 rounded">Fast Loan</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button onclick="inquireCar('Toyota Alphard Z AGH40')" class="w-full bg-amber-400 hover:bg-amber-300 text-zinc-950 font-extrabold py-3 rounded-xl text-xs sm:text-sm transition">
+            Enquire Unit & Book Viewing →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Monthly Loan Estimator (Like Carro/Carsome) -->
+  <section id="calculator" class="max-w-4xl mx-auto px-4 pb-16">
+    <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 sm:p-8">
+      <h3 class="text-xl font-extrabold text-white mb-1">Monthly Installment Estimator</h3>
+      <p class="text-xs text-zinc-400 mb-5">Estimate your monthly commitment before booking a test drive:</p>
+      <div class="grid sm:grid-cols-3 gap-4 mb-5">
+        <div>
+          <label class="block text-xs font-bold text-zinc-300 mb-1">Car Price (RM)</label>
+          <input type="number" id="carPrice" value="250000" oninput="calcLoan()" class="w-full bg-zinc-950 border border-zinc-700 rounded-xl px-3 py-2.5 text-sm text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-zinc-300 mb-1">Downpayment (RM)</label>
+          <input type="number" id="downpayment" value="25000" oninput="calcLoan()" class="w-full bg-zinc-950 border border-zinc-700 rounded-xl px-3 py-2.5 text-sm text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-zinc-300 mb-1">Tenure (Years)</label>
+          <select id="tenure" onchange="calcLoan()" class="w-full bg-zinc-950 border border-zinc-700 rounded-xl px-3 py-2.5 text-sm text-white">
+            <option value="5">5 Years</option>
+            <option value="7">7 Years</option>
+            <option value="9" selected>9 Years</option>
+          </select>
+        </div>
+      </div>
+      <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 flex flex-col sm:flex-row justify-between items-center gap-3">
+        <div>
+          <p class="text-xs text-zinc-400">Estimated Monthly (at 2.8% p.a.)</p>
+          <p id="monthlyResult" class="text-2xl font-black text-amber-400">RM 2,608 / month</p>
+        </div>
+        <button onclick="inquireLoan()" class="bg-white hover:bg-zinc-200 text-zinc-950 font-bold text-xs px-5 py-3 rounded-xl transition">
+          Check Loan Eligibility →
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-zinc-900 border-t border-zinc-800 py-8 px-4 text-xs text-zinc-400">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between gap-4">
+      <div>
+        <p class="text-white font-bold text-sm">LUXE Vehicles Malaysia</p>
+        <p>"Your Dream Car Journey Starts Here" • Concept Preview by YazTech</p>
+      </div>
+      <p class="text-amber-400 font-semibold">@luxevehiclesmalaysia</p>
+    </div>
+  </footer>
+
+  <script>
+    let activeCat = 'ALL';
+
+    function setCategory(cat) {
+      activeCat = cat;
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        btn.classList.remove('bg-amber-400', 'text-zinc-950', 'font-bold');
+        btn.classList.add('bg-zinc-800', 'text-zinc-300', 'font-semibold');
+      });
+      event.target.classList.remove('bg-zinc-800', 'text-zinc-300', 'font-semibold');
+      event.target.classList.add('bg-amber-400', 'text-zinc-950', 'font-bold');
+      filterCars();
+    }
+
+    function filterCars() {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      const cards = document.querySelectorAll('.car-card');
+      let visible = 0;
+      cards.forEach(card => {
+        const matchesCat = activeCat === 'ALL' || card.dataset.category === activeCat;
+        const matchesText = card.dataset.name.includes(q);
+        if (matchesCat && matchesText) {
+          card.style.display = 'flex';
+          visible++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      document.getElementById('unitCount').innerText = `Showing ${visible} Unit${visible !== 1 ? 's' : ''}`;
+    }
+
+    function calcLoan() {
+      const price = parseFloat(document.getElementById('carPrice').value) || 0;
+      const dp = parseFloat(document.getElementById('downpayment').value) || 0;
+      const years = parseInt(document.getElementById('tenure').value) || 9;
+      const loan = Math.max(0, price - dp);
+      const totalInterest = loan * 0.028 * years;
+      const monthly = Math.round((loan + totalInterest) / (years * 12));
+      document.getElementById('monthlyResult').innerText = `RM ${monthly.toLocaleString()} / month`;
+    }
+
+    function inquireCar(model) {
+      alert(`Demo Action:\nThis button will open LUXE Vehicles' WhatsApp directly with pre-filled text:\n\n"Hi LUXE Vehicles! I'm interested in the ${model}. Is it still available for viewing?"`);
+    }
+
+    function inquireLoan() {
+      const monthly = document.getElementById('monthlyResult').innerText;
+      alert(`Demo Action:\nOpens WhatsApp directly with:\n\n"Hi LUXE Vehicles! I calculated an estimated ${monthly} on your website and would like to check loan eligibility."`);
+    }
+  </script>
+</body>
+</html>
